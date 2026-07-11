@@ -15,8 +15,8 @@
 
 -- See https://wiki.hypr.land/Configuring/Basics/Monitors/
 -- hyprctl monitors all
-hl.monitor({ output = "eDP-1", mode = "1920x1080@144", position = "auto", scale = 1 })
-hl.monitor({ output = "HDMI-A-1", mode = "2560x1440@144", position = "auto", scale = 1.25 })
+hl.monitor({ output = "eDP-1", mode = "1920x1080@60", position = "auto", scale = 1.20 })
+--hl.monitor({ output = "HDMI-A-1", mode = "2560x1440@144", position = "auto", scale = 1.25 })
 --hl.monitor({ output = "eDP-1", mode = "1920x1080@60", position = "0x0", scale = 1 })
 
 ---------------------
